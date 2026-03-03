@@ -1,0 +1,5 @@
+{
+  "name": "MindEase: Student Mental Health Support",
+  "description": "An AI-powered early support platform for students to track mood via journaling, receive personalized coping techniques, and find local professional help.",
+  "requestFramePermissions": ["geolocation"]
+}
